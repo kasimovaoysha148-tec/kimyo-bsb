@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BSB-3 Ekologiya — Tuproq va suvni ion birikmalardan tozalash</title>
+  <meta
+    name="description"
+    content="BSB-3 loyiha ishi: Tuproq va suvning ifloslanishida ion bogʻlanishli birikmalarni aniqlash, 3D laboratoriya maketi va interaktiv tozalash simulyatori."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#asosiy-mazmun">Asosiy mazmunga oʻtish</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#bosh-sahifa">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.7c-3.8 4.6-6.5 8-6.5 11.4a6.5 6.5 0 1 0 13 0c0-3.4-2.7-6.8-6.5-11.4z" />
+          </svg>
+        </span>
+        <span class="brand-name">BSB-3 Ekologiya</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Asosiy navigatsiya">
+        <a href="#muammo">Muammo</a>
+        <a href="#ion-birikmalar">Ion birikmalar</a>
+        <a href="#maket-3d">3D Maket</a>
+        <a href="#simulyator">Simulyator</a>
+        <a href="#tozalash-goyasi">4 bosqich</a>
+        <a href="#oyin-viktorina">Oʻyin va savol</a>
+        <a href="#natijalar">Natijalar</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="topic-pill">KIMYO VA EKOLOGIYA</span>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Menyuni ochish"
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#muammo">Muammo</a>
+      <a href="#ion-birikmalar">Ion birikmalar</a>
+      <a href="#maket-3d">3D Maket</a>
+      <a href="#simulyator">Simulyator</a>
+      <a href="#tozalash-goyasi">4 bosqich</a>
+      <a href="#oyin-viktorina">Oʻyin va savol</a>
+      <a href="#natijalar">Natijalar</a>
+    </div>
+  </header>
+
+  <main id="asosiy-mazmun">
+    <!-- Hero -->
+    <section id="bosh-sahifa" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="dot" aria-hidden="true"></span>
+            BSB-3 Loyiha ishi
+          </div>
+          <h1>Tuproq va suvni ion birikmalardan tozalash gʻoyasi</h1>
+          <p class="hero-lead">
+            Ifloslanish manbalarini aniqlaymiz, zararli ionlarning taʼsirini oʻrganamiz va
+            ulardan tozalash uchun 3D maket hamda bosqichma-bosqich laboratoriya yechimini
+            taqdim etamiz.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#simulyator">
+              Simulyatorni sinash
+              <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn btn-secondary" href="#maket-3d">3D maketni koʻrish</a>
+          </div>
+        </div>
+
+        <aside class="scheme-card" aria-label="Jarayon sxemasi">
+          <div class="scheme-top">
+            <span class="scheme-kicker">01 / JARAYON SXEMASI</span>
+            <span class="scheme-badge">TAJRIBA MODELI</span>
+          </div>
+          <h2>Namuna qanday tozalanadi?</h2>
+          <p class="scheme-sub">Ifloslangan namunadan raqamli nazoratgacha</p>
+
+          <div class="scheme-steps">
+            <div class="scheme-box">
+              <div class="scheme-icon scheme-icon--amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.7c-3.8 4.6-6.5 8-6.5 11.4a6.5 6.5 0 1 0 13 0c0-3.4-2.7-6.8-6.5-11.4z" />
+                </svg>
+              </div>
+              <div class="scheme-label">Iflos namuna</div>
+              <div class="scheme-num">01</div>
+            </div>
+
+            <span class="scheme-arrow" aria-hidden="true">→</span>
+
+            <div class="scheme-box">
+              <div class="scheme-icon scheme-icon--teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 4 21 4 14 12.5 14 19 10 21 10 12.5 3 4" />
+                </svg>
+              </div>
+              <div class="scheme-label">Tozalash</div>
+              <div class="scheme-num">02</div>
+            </div>
+
+            <span class="scheme-arrow" aria-hidden="true">→</span>
+
+            <div class="scheme-box">
+              <div class="scheme-icon scheme-icon--blue" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="3" />
+                  <polyline points="8.5 12.5 11 15 16 9.5" />
+                </svg>
+              </div>
+              <div class="scheme-label">Nazorat</div>
+              <div class="scheme-num">03</div>
+            </div>
+          </div>
+
+          <p class="scheme-note">
+            <span class="info-dot" aria-hidden="true">i</span>
+            Qayta foydalanishdan oldin suvning TDS va pH koʻrsatkichlari tekshiriladi.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 / Muammo -->
+    <section id="muammo" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 / MUAMMO</span>
+          <h2>Ifloslanish qayerdan boshlanadi?</h2>
+          <p class="section-desc">
+            Suvda erigan ionlar koʻzga koʻrinmasligi mumkin, ammo ular tuproq unumdorligi
+            va tirik organizmlarga jiddiy taʼsir qiladi.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--3">
+          <article class="info-card">
+            <div class="card-icon card-icon--teal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 20h20" />
+                <path d="M4 20V10l5 3V10l5 3V6h6v14" />
+              </svg>
+            </div>
+            <h3>Sanoat chiqindilari</h3>
+            <p class="card-sub card-sub--teal">Ogʻir metall tuzlari</p>
+            <p class="card-text">
+              Konchilik va metallga ishlov berish oqovalaridan <code>Pb²⁺</code> va
+              <code>Cu²⁺</code> kabi zaharli kationlar suv havzalariga tushishi mumkin.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon card-icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 4 13V4h9a7 7 0 0 1 7 7v1a8 8 0 0 1-9 8z" />
+                <path d="M4 20l9-9" />
+              </svg>
+            </div>
+            <h3>Qishloq xoʻjaligi</h3>
+            <p class="card-sub card-sub--blue">Ortiqcha nitrat va fosfatlar</p>
+            <p class="card-text">
+              Meʼyordan ortiq mineral oʻgʻitlar yomgʻir suvi bilan oqib,
+              <code>NO₃⁻</code> va <code>PO₄³⁻</code> ionlarini tuproq hamda suvga olib kiradi.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon card-icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3L2 20h20L12 3z" />
+                <line x1="12" y1="10" x2="12" y2="14" />
+                <circle cx="12" cy="17" r="0.6" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Ekologik xavf</h3>
+            <p class="card-sub card-sub--amber">Tuproq shoʻrlanishi va suv sifati</p>
+            <p class="card-text">
+              Tuzlar va metall ionlari toʻplanishi tuproq unumdorligini pasaytiradi,
+              oʻsimlik oʻsishini sekinlashtiradi va suv ekotizimiga zarar yetkazadi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Ion birikmalar -->
+    <section id="ion-birikmalar" class="section section--tinted">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="section-kicker">02 / ION BIRIKMALAR</span>
+            <h2>Ion bogʻlanishli birikmalar</h2>
+            <p class="section-desc">
+              Suvda eriganda ionlarga dissotsilanadigan asosiy birikmalar: formulasi, manbasi va taʼsiri.
+            </p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Ion turini saralash">
+            <button class="filter-pill is-active" type="button" data-ion-filter="all">Barchasi</button>
+            <button class="filter-pill" type="button" data-ion-filter="metal">Ogʻir metallar</button>
+            <button class="filter-pill" type="button" data-ion-filter="salt">Tuz va oʻgʻitlar</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="ion-table">
+            <thead>
+              <tr>
+                <th scope="col">Birikma / formula</th>
+                <th scope="col">Ajraladigan ionlar</th>
+                <th scope="col">Manba</th>
+                <th scope="col">Ekologik taʼsiri</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-ion-group="salt">
+                <td><strong>Nitratlar</strong> · <code>KNO₃</code></td>
+                <td class="ion-cell"><code>K⁺</code>, <code>NO₃⁻</code></td>
+                <td>Mineral oʻgʻitlar</td>
+                <td>Ortiqcha nitrat ichimlik suvi sifatini pasaytiradi.</td>
+              </tr>
+              <tr data-ion-group="metal">
+                <td><strong>Ogʻir metall tuzlari</strong> · <code>CuSO₄</code> / <code>Pb(NO₃)₂</code></td>
+                <td class="ion-cell"><code>Cu²⁺</code>, <code>Pb²⁺</code>, <code>SO₄²⁻</code></td>
+                <td>Sanoat oqovalari</td>
+                <td>Suv organizmlari va oʻsimliklar uchun yuqori darajada zaharli.</td>
+              </tr>
+              <tr data-ion-group="salt">
+                <td><strong>Xloridlar</strong> · <code>NaCl</code></td>
+                <td class="ion-cell"><code>Na⁺</code>, <code>Cl⁻</code></td>
+                <td>Shoʻr oqova va sugʻorish suvi</td>
+                <td>Suv va tuproq shoʻrlanishini kuchaytiradi, ildizni quritadi.</td>
+              </tr>
+              <tr data-ion-group="salt">
+                <td><strong>Sulfatlar / fosfatlar</strong> · <code>Na₂SO₄</code> / <code>K₃PO₄</code></td>
+                <td class="ion-cell"><code>Na⁺</code>, <code>SO₄²⁻</code> / <code>K⁺</code>, <code>PO₄³⁻</code></td>
+                <td>Oʻgʻitlar va sanoat oqovalari</td>
+                <td>Ortiqcha fosfat suv oʻtlarining haddan tashqari koʻpayishiga olib keladi.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="table-footnote">
+          <span class="info-dot info-dot--dark" aria-hidden="true">i</span>
+          Formulalar namuna sifatida keltirilgan. Zarar darajasi ion turi va konsentratsiyasiga bogʻliq.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 / 3D Maket koʻrgazmasi -->
+    <section id="maket-3d" class="section">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="section-kicker">03 / 3D MAKET KOʻRGAZMASI</span>
+            <h2>Izometrik laboratoriya maketi</h2>
+            <p class="section-desc">
+              Maket qismlarining ustiga bosing — har bir bosqichning vazifasi va kimyoviy
+              jarayoni bilan batafsil tanishing.
+            </p>
+          </div>
+          <button class="btn btn-secondary btn-sm" type="button" id="open-zoom-btn">
+            Maketni kattalashtirish
+          </button>
+        </div>
+
+        <div class="maket-showcase">
+          <div class="maket-stage">
+            <img
+              src="bsb3-3d-maket.jpg"
+              alt="BSB-3: Tuproq va suvni tozalash 3D izometrik laboratoriya maketi"
+              class="maket-image"
+            />
+            <button
+              class="hotspot is-active"
+              type="button"
+              style="left: 22%; top: 34%;"
+              data-stage="1"
+              aria-pressed="true"
+              aria-label="1-qism: Ifloslangan muhit"
+            >
+              1
+            </button>
+            <button
+              class="hotspot"
+              type="button"
+              style="left: 42%; top: 44%;"
+              data-stage="2"
+              aria-pressed="false"
+              aria-label="2-qism: Mexanik filtrlash"
+            >
+              2
+            </button>
+            <button
+              class="hotspot"
+              type="button"
+              style="left: 57%; top: 50%;"
+              data-stage="3"
+              aria-pressed="false"
+              aria-label="3-qism: Ion almashinuv va adsorbsiya"
+            >
+              3
+            </button>
+            <button
+              class="hotspot"
+              type="button"
+              style="left: 78%; top: 64%;"
+              data-stage="4"
+              aria-pressed="false"
+              aria-label="4-qism: Toza natija va nazorat"
+            >
+              4
+            </button>
+          </div>
+
+          <aside class="maket-detail" aria-live="polite">
+            <div class="maket-tabs" role="tablist" aria-label="Maket bosqichlari">
+              <button class="maket-tab is-active" type="button" data-stage="1" role="tab" aria-selected="true">01</button>
+              <button class="maket-tab" type="button" data-stage="2" role="tab" aria-selected="false">02</button>
+              <button class="maket-tab" type="button" data-stage="3" role="tab" aria-selected="false">03</button>
+              <button class="maket-tab" type="button" data-stage="4" role="tab" aria-selected="false">04</button>
+            </div>
+            <span class="detail-badge" id="maket-badge">Kirish qismi</span>
+            <h3 id="maket-title">1. Ifloslangan muhit</h3>
+            <p id="maket-desc" class="detail-desc">
+              Yuqori pogʻonadagi ikkita shaffof akril rezervuarda ogʻir metall va nitrat ionlari
+              bilan ifloslangan loyqa suv hamda shoʻrlangan tuproq namunasi joylashgan.
+            </p>
+            <ul id="maket-points" class="detail-list">
+              <li>Asosiy ionlar: <code>Pb²⁺</code>, <code>Cu²⁺</code>, <code>NO₃⁻</code>, <code>Na⁺</code>, <code>Cl⁻</code></li>
+              <li>Boshlangʻich holat: loyqa suv va yuqori tuz miqdori</li>
+              <li>Keyingi uzatish: shaffof naycha orqali 1-bosqichga oʻtadi</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Interaktiv tozalash simulyatori -->
+    <section id="simulyator" class="section section--tinted">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 / INTERAKTIV SIMULYATOR</span>
+          <h2>Tozalash tajribasi simulyatori</h2>
+          <p class="section-desc">
+            Ifloslangan namuna turini tanlang, filtr bosqichlarini yoqing va raqamli
+            <strong>TDS / pH</strong> sensori hamda ion tarkibi qanday oʻzgarishini kuzating.
+          </p>
+        </div>
+
+        <div class="simulator-grid">
+          <!-- Controls -->
+          <div class="sim-controls-card">
+            <div class="sim-block">
+              <h3 class="sim-heading">1. Namuna turini tanlang</h3>
+              <div class="sample-options" role="radiogroup" aria-label="Namuna turlari">
+                <button class="sample-btn is-selected" type="button" data-sample="industrial" aria-pressed="true">
+                  <span class="sample-title">Sanoat oqova suvi</span>
+                  <span class="sample-meta">Pb²⁺, Cu²⁺, SO₄²⁻ · Boshlangʻich TDS: 840 ppm · pH 4.8</span>
+                </button>
+                <button class="sample-btn" type="button" data-sample="agro" aria-pressed="false">
+                  <span class="sample-title">Qishloq xoʻjaligi drenaji</span>
+                  <span class="sample-meta">NO₃⁻, K⁺, PO₄³⁻ · Boshlangʻich TDS: 620 ppm · pH 6.1</span>
+                </button>
+                <button class="sample-btn" type="button" data-sample="saline" aria-pressed="false">
+                  <span class="sample-title">Shoʻrlangan tuproq eritmasi</span>
+                  <span class="sample-meta">Na⁺, Cl⁻, SO₄²⁻ · Boshlangʻich TDS: 1180 ppm · pH 8.3</span>
+                </button>
+                <button class="sample-btn" type="button" data-sample="mixed" aria-pressed="false">
+                  <span class="sample-title">Aralash laboratoriya namunasi</span>
+                  <span class="sample-meta">Pb²⁺, Cu²⁺, NO₃⁻, Cl⁻ · Boshlangʻich TDS: 760 ppm · pH 5.5</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="sim-block">
+              <h3 class="sim-heading">2. Filtr qatlamlarini faollashtiring</h3>
+              <div class="filter-toggles">
+                <label class="toggle-item">
+                  <input type="checkbox" id="flt-mechanical" checked />
+                  <span>
+                    <strong>Mexanik filtrlash (shagʻal + yirik qum)</strong>
+                    <small>Qum, loy va yirik zarrachalarni ushlaydi (erigan ionlarni kamaytirmaydi).</small>
+                  </span>
+                </label>
+
+                <label class="toggle-item">
+                  <input type="checkbox" id="flt-carbon" checked />
+                  <span>
+                    <strong>Faollashtirilgan koʻmir qatlami</strong>
+                    <small>Organik hid/rang beruvchi moddalar va qisman metall izlarini adsorbsiya qiladi.</small>
+                  </span>
+                </label>
+
+                <label class="toggle-item">
+                  <input type="checkbox" id="flt-ion" checked />
+                  <span>
+                    <strong>Tabiiy seolit va ion almashinuvchi qatron</strong>
+                    <small><code>Pb²⁺</code>, <code>Cu²⁺</code>, <code>NO₃⁻</code> va tuz ionlarini ushlab qolib, pH ni muvozanatlashtiradi.</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="sim-actions">
+              <button class="btn btn-primary" type="button" id="run-sim-btn">
+                Tajribani ishga tushirish
+                <span aria-hidden="true">→</span>
+              </button>
+              <button class="btn btn-secondary" type="button" id="reset-sim-btn">Qayta tiklash</button>
+            </div>
+          </div>
+
+          <!-- Output Monitor -->
+          <div class="sim-monitor-card" aria-live="polite">
+            <div class="monitor-top">
+              <div>
+                <span class="monitor-kicker">JONLI NAZORAT PANELI</span>
+                <h3 id="sim-sample-name">Sanoat oqova suvi</h3>
+              </div>
+              <span class="status-pill status-pill--good" id="sim-status-badge">Xavfsiz koʻrsatkich</span>
+            </div>
+
+            <!-- Visual pipeline -->
+            <div class="pipeline" id="sim-pipeline">
+              <div class="pipe-node">
+                <div class="pipe-tank pipe-tank--dirty" id="tank-in"></div>
+                <span>Kirish</span>
+              </div>
+              <div class="pipe-flow" aria-hidden="true">→</div>
+              <div class="pipe-node">
+                <div class="pipe-tank pipe-tank--mech" id="tank-mech"></div>
+                <span>Mexanik</span>
+              </div>
+              <div class="pipe-flow" aria-hidden="true">→</div>
+              <div class="pipe-node">
+                <div class="pipe-tank pipe-tank--ion" id="tank-ion"></div>
+                <span>Ion blok</span>
+              </div>
+              <div class="pipe-flow" aria-hidden="true">→</div>
+              <div class="pipe-node">
+                <div class="pipe-tank pipe-tank--clean" id="tank-out"></div>
+                <span>Natija</span>
+              </div>
+            </div>
+
+            <!-- Digital sensor readout -->
+            <div class="sensor-grid">
+              <div class="sensor-screen">
+                <span class="sensor-label">TDS (Umumiy erigan tuzlar)</span>
+                <div class="sensor-value"><span id="tds-val">42</span> <small>ppm</small></div>
+                <span class="sensor-compare" id="tds-compare">Boshlangʻich: 840 ppm (−95%)</span>
+              </div>
+              <div class="sensor-screen">
+                <span class="sensor-label">pH koʻrsatkichi</span>
+                <div class="sensor-value"><span id="ph-val">7.2</span></div>
+                <span class="sensor-compare" id="ph-compare">Neytral muhit (meʼyor: 6.5–8.0)</span>
+              </div>
+              <div class="sensor-screen">
+                <span class="sensor-label">Suv tiniqligi</span>
+                <div class="sensor-value"><span id="clarity-val">98</span><small>%</small></div>
+                <span class="sensor-compare" id="plant-note">Oʻsimlik oʻsishi: Sogʻlom</span>
+              </div>
+            </div>
+
+            <!-- Ion reduction bars -->
+            <div class="ion-bars">
+              <div class="ion-bars-head">
+                <h4>Ionlar konsentratsiyasi (mg/L)</h4>
+                <span class="legend">Boshlangʻich → Tozalangandan keyin</span>
+              </div>
+              <div id="ion-bars-list" class="ion-bars-list"></div>
+            </div>
+
+            <p class="sim-conclusion" id="sim-conclusion">
+              Barcha uch bosqich yoqilgan: mexanik qatlam loyqalikni ushladi, koʻmir va ion almashinuvchi blok esa ogʻir metallar hamda tuz ionlarini xavfsiz meʼyorgacha kamaytirdi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Tozalashning 4 bosqichi -->
+    <section id="tozalash-goyasi" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">05 / TOZALASH GʻOYASI</span>
+          <h2>Tozalashning 4 bosqichi</h2>
+          <p class="section-desc">
+            Avval namunani tekshiramiz, keyin aniqlangan ionlarga mos tozalash usulini qoʻllaymiz.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--4">
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-badge">01</span>
+              <span class="step-icon" aria-hidden="true">🧪</span>
+            </div>
+            <h3>Namuna olish va ionlarni aniqlash</h3>
+            <p>
+              Suv yoki tuproq namunasini oling. Sinov chiziqchalari yoki laboratoriya tahlili
+              bilan ion turi va boshlangʻich miqdorini aniqlang.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-badge">02</span>
+              <span class="step-icon" aria-hidden="true">▽</span>
+            </div>
+            <h3>Mexanik filtrlash</h3>
+            <p>
+              Qum, loy va boshqa qattiq zarrachalarni shagʻal-qum qatlami bilan ajrating.
+              Bu bosqich erigan ionlarni olib tashlamaydi.
+            </p>
+          </article>
+
+          <article class="step-card step-card--highlight">
+            <div class="step-card-top">
+              <span class="step-badge step-badge--dark">03</span>
+              <span class="step-icon" aria-hidden="true">☍</span>
+            </div>
+            <h3>Ion almashinuvi va adsorbsiya</h3>
+            <p>
+              Mos ionlar uchun tabiiy seolit yoki ionit tanlang. Faollashtirilgan koʻmir
+              organik ifloslantiruvchilarni yutadi.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card-top">
+              <span class="step-badge">04</span>
+              <span class="step-icon" aria-hidden="true">☑</span>
+            </div>
+            <h3>Nazorat va qayta foydalanish</h3>
+            <p>
+              TDS va pH miqdorini qayta oʻlchang va dastlabki natija bilan solishtiring.
+              Suvni faqat meʼyorlar bajarilsa qayta ishlating.
+            </p>
+          </article>
+        </div>
+
+        <div class="safety-banner" role="note">
+          <span class="safety-icon" aria-hidden="true">⚠</span>
+          <p>
+            <strong>Xavfsizlik:</strong> tajriba namunalarini ichmang. Ishlatilgan filtr
+            materiallarini oʻqituvchi nazoratida utilizatsiya qiling.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Oʻyin va Ekologik Viktorina -->
+    <section id="oyin-viktorina" class="section section--tinted">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <span class="section-kicker">06 / OʻYIN VA VIKTORINA</span>
+            <h2>Bilimni sinash: oʻyin va savollar</h2>
+            <p class="section-desc">
+              Avval savol-javob viktorinasida bilimingizni tekshiring, soʻng tezkor mini-oʻyinda
+              zararli ionlarni toʻgʻri filtrga yoʻnaltiring.
+            </p>
+          </div>
+          <div class="mode-switch" role="tablist" aria-label="Oʻyin yoki viktorina tanlash">
+            <button class="mode-btn is-active" type="button" role="tab" aria-selected="true" data-activity-tab="quiz">
+              Ekologik viktorina
+            </button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-activity-tab="game">
+              Ionlarni ushla! (Oʻyin)
+            </button>
+          </div>
+        </div>
+
+        <!-- Quiz Panel -->
+        <div id="panel-quiz" class="activity-card" role="tabpanel">
+          <div class="quiz-header">
+            <div class="quiz-progress-meta">
+              <span id="quiz-step-label">Savol 1 / 6</span>
+              <span id="quiz-score-label">Toʻplangan ball: 0</span>
+            </div>
+            <div class="quiz-progress-track" aria-hidden="true">
+              <div class="quiz-progress-fill" id="quiz-progress-fill" style="width: 16.6%;"></div>
+            </div>
+          </div>
+
+          <div id="quiz-body">
+            <h3 id="quiz-question" class="quiz-question"></h3>
+            <div id="quiz-options" class="quiz-options"></div>
+            <div id="quiz-feedback" class="quiz-feedback" hidden aria-live="polite"></div>
+            <div class="quiz-footer">
+              <button class="btn btn-primary" type="button" id="quiz-next-btn" hidden>
+                Keyingi savol <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="quiz-result" class="quiz-result" hidden aria-live="polite">
+            <div class="result-badge" id="quiz-result-badge">Natija</div>
+            <h3 id="quiz-result-title"></h3>
+            <p id="quiz-result-summary"></p>
+            <button class="btn btn-primary" type="button" id="quiz-restart-btn">
+              Viktorinani qaytadan boshlash
+            </button>
+          </div>
+        </div>
+
+        <!-- Mini-game Panel -->
+        <div id="panel-game" class="activity-card" role="tabpanel" hidden>
+          <div class="game-hud">
+            <div class="hud-stat">
+              <span>Ball</span>
+              <strong id="game-score">0</strong>
+            </div>
+            <div class="hud-stat">
+              <span>Vaqt</span>
+              <strong id="game-time">45 s</strong>
+            </div>
+            <div class="hud-stat">
+              <span>Urinish</span>
+              <strong id="game-lives">❤️❤️❤️</strong>
+            </div>
+            <div class="hud-stat">
+              <span>Rekord</span>
+              <strong id="game-best">0</strong>
+            </div>
+          </div>
+
+          <div class="game-arena">
+            <div class="game-target-box" id="game-target-box">
+              <span class="game-target-tag" id="game-item-type">Oʻyin tayyor</span>
+              <div class="game-target-name" id="game-item-name">Ion va zarrachalarni toʻgʻri filtrga yuboring!</div>
+              <p class="game-target-hint" id="game-item-hint">
+                45 soniya ichida har bir ifloslantiruvchi uchun mos tozalash blokini bosing.
+              </p>
+            </div>
+
+            <div class="game-controls">
+              <button class="filter-choice-btn" type="button" data-filter-choice="mech" disabled>
+                <span class="choice-kicker">1-BLOK</span>
+                <strong>Mexanik filtr</strong>
+                <small>Shagʻal va yirik qum</small>
+              </button>
+              <button class="filter-choice-btn" type="button" data-filter-choice="carbon" disabled>
+                <span class="choice-kicker">2-BLOK</span>
+                <strong>Faollashtirilgan koʻmir</strong>
+                <small>Organik modda va hid</small>
+              </button>
+              <button class="filter-choice-btn" type="button" data-filter-choice="ion" disabled>
+                <span class="choice-kicker">3-BLOK</span>
+                <strong>Seolit va ionit</strong>
+                <small>Pb²⁺, Cu²⁺, NO₃⁻, Na⁺/Cl⁻</small>
+              </button>
+            </div>
+
+            <div class="game-feedback" id="game-feedback" aria-live="polite">
+              Boshlash uchun quyidagi tugmani bosing.
+            </div>
+
+            <div class="game-actions">
+              <button class="btn btn-primary" type="button" id="game-start-btn">Oʻyinni boshlash</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Kutilayotgan natijalar -->
+    <section id="natijalar" class="section">
+      <div class="container">
+        <div class="results-panel">
+          <div class="section-head">
+            <span class="section-kicker">07 / NATIJALAR</span>
+            <h2>Kutilayotgan natijalar</h2>
+            <p class="section-desc">
+              Taklif etilgan usulning samarasi tajribadan oldingi va keyingi oʻlchovlar bilan baholanadi.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid--3">
+            <article class="result-card">
+              <div class="card-icon card-icon--teal" aria-hidden="true">📉</div>
+              <h3>Zararli ionlar kamayishi</h3>
+              <p>
+                Tanlangan ionlarning miqdori qayta TDS/pH va sifat tahlili orqali boshlangʻich
+                namuna bilan solishtiriladi.
+              </p>
+            </article>
+
+            <article class="result-card">
+              <div class="card-icon card-icon--teal" aria-hidden="true">🛡</div>
+              <h3>Ekologik xavfsizlik</h3>
+              <p>
+                Ifloslantiruvchi ionlarni kamaytirish suv va tuproqqa tushadigan zararli
+                kimyoviy yukni pasaytiradi.
+              </p>
+            </article>
+
+            <article class="result-card">
+              <div class="card-icon card-icon--teal" aria-hidden="true">⇄</div>
+              <h3>Amaliy qoʻllash</h3>
+              <p>
+                Jarayonni maktab tajribasidan boshlab, mahalliy sugʻorish suvi va tuproq
+                namunalari uchun moslashtirish mumkin.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <div class="footer-brand">
+          <span aria-hidden="true">💧</span>
+          <span>BSB-3 Ekologiya</span>
+        </div>
+        <p class="footer-desc">
+          Tuproq va suvning ifloslanishida ion bogʻlanishli birikmalarni aniqlab, ularni
+          tozalash gʻoyasini ishlab chiqish loyihasi.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <span class="footer-kicker">TEZKOR HAVOLALAR</span>
+        <div class="footer-links">
+          <a href="#muammo">Muammo</a>
+          <a href="#ion-birikmalar">Ion birikmalar</a>
+          <a href="#maket-3d">3D Maket</a>
+          <a href="#simulyator">Simulyator</a>
+          <a href="#oyin-viktorina">Oʻyin va savol</a>
+          <a href="#natijalar">Natijalar</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>BSB-3 · Kimyo va ekologiya</span>
+      <span>Oʻquv loyihasi</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox dialog for 3D Maket -->
+  <dialog id="maket-dialog" class="maket-dialog" aria-label="3D maket kattalashtirilgan koʻrinishi">
+    <div class="dialog-header">
+      <strong>BSB-3: Tuproq va suvni tozalash 3D maketi</strong>
+      <button type="button" class="dialog-close" id="close-zoom-btn" aria-label="Yopish">✕</button>
+    </div>
+    <img src="bsb3-3d-maket.jpg" alt="BSB-3 3D izometrik maket toʻliq koʻrinishi" />
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
